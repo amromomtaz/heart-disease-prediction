@@ -1,0 +1,74 @@
+# ---------------------------
+# Python cache & compiled files
+# ---------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ---------------------------
+# Virtual environments
+# ---------------------------
+venv/
+.venv/
+env/
+ENV/
+
+# ---------------------------
+# Jupyter Notebook checkpoints
+# ---------------------------
+.ipynb_checkpoints/
+
+# ---------------------------
+# IDE / Editor specific
+# ---------------------------
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ---------------------------
+# Logs & temporary files
+# ---------------------------
+*.log
+logs/
+tmp/
+temp/
+
+# ---------------------------
+# OS generated files
+# ---------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------------------------
+# Environment / Config files
+# ---------------------------
+*.env
+config.json
+
+# ---------------------------
+# Data folder
+# ---------------------------
+data/*
+
+# ---------------------------
+# Models folder
+# ---------------------------
+models/*
+
+# ---------------------------
+# Results folder
+# ---------------------------
+results/*
+
+# ---------------------------
+# Deployment / UI folder
+# ---------------------------
+ui/*
+deployment/*
+
+# ---------------------------
+# Notebook outputs (optional)
+# ---------------------------
+*.ipynb
